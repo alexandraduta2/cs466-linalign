@@ -1,0 +1,21 @@
+set	name	accession	length_bp	topology	complete	fasta_file	rotation_bp	notes
+sarbecovirus	SARS-CoV-2	NC_045512.2	29903	linear	yes	data/raw/sarbecovirus.fasta	0	Wuhan-Hu-1 reference
+sarbecovirus	RaTG13	MN996532.2	29855	linear	yes	data/raw/sarbecovirus.fasta	0
+sarbecovirus	ZC45	MG772933.1	29802	linear	yes	data/raw/sarbecovirus.fasta	0
+sarbecovirus	ZXC21	MG772934.1	29732	linear	yes	data/raw/sarbecovirus.fasta	0
+sarbecovirus	HKU3-1	DQ022305.2	29728	linear	yes	data/raw/sarbecovirus.fasta	0
+sarbecovirus	WIV1	KF367457.1	30309	linear	yes	data/raw/sarbecovirus.fasta	0
+sarbecovirus	SARS-CoV Tor2	NC_004718.3	29751	linear	yes	data/raw/sarbecovirus.fasta	0
+mito	human	NC_012920.1	16569	circular	yes	data/processed/mito_rotated.fasta	576	rCRS; rotated to start at tRNA-Phe, so positions no longer match rCRS numbering
+mito	chimpanzee	NC_001643.1	16554	circular	yes	data/processed/mito_rotated.fasta	0
+mito	bonobo	NC_001644.1	16563	circular	yes	data/processed/mito_rotated.fasta	0
+mito	gorilla	NC_011120.1	16412	linear	yes	data/processed/mito_rotated.fasta	0	record labelled linear but starts at tRNA-Phe like the others
+mito	orangutan	NC_001646.1	16389	circular	yes	data/processed/mito_rotated.fasta	0	Pongo pygmaeus
+mito	gibbon	NC_002082.1	16472	circular	yes	data/processed/mito_rotated.fasta	0	Hylobates lar
+mito	rhesus macaque	NC_005943.1	16564	circular	yes	data/processed/mito_rotated.fasta	537	rotated to start at tRNA-Phe
+mito	baboon	NC_001992.1	16521	circular	yes	data/processed/mito_rotated.fasta	0	Papio hamadryas
+hiv	HXB2	K03455.1	9719	linear	yes	data/raw/hiv_hxb2.fasta	0	HIV benchmark set is data/raw/hiv.fasta (scripts/fetch_hiv_ncbi.py)
+globin	human cluster	U01317.1	73308	linear	region	data/raw/globin_human.fasta	0	HUMHBB; mouse cluster is X14061.1 (last row)
+demo	human HBB mRNA	NM_000518.5	628	linear	mRNA	data/raw/demo_hbb.fasta	0	README example
+demo	mouse Hbb-bs mRNA	NM_001201391.1	639	linear	mRNA	data/raw/demo_hbb.fasta	0	README example
+globin	mouse cluster	X14061.1	55856	linear	region	data/raw/globin_mouse.fasta	0	BALB/c beta-globin complex; same orientation as human; not reverse-complemented
